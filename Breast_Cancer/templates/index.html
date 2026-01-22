@@ -1,0 +1,77 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Breast Cancer Prediction System</title>
+    <style>
+      body {
+        font-family: Arial;
+        background: #f4f4f4;
+      }
+      .container {
+        width: 400px;
+        margin: 50px auto;
+        background: white;
+        padding: 20px;
+        border-radius: 5px;
+      }
+      input,
+      button {
+        width: 100%;
+        margin: 5px 0;
+        padding: 8px;
+      }
+      button {
+        background: #007bff;
+        color: white;
+        border: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h2>Breast Cancer Prediction</h2>
+      <form method="POST">
+        <input
+          type="number"
+          step="any"
+          name="radius_mean"
+          placeholder="Radius Mean"
+          required
+        />
+        <input
+          type="number"
+          step="any"
+          name="texture_mean"
+          placeholder="Texture Mean"
+          required
+        />
+        <input
+          type="number"
+          step="any"
+          name="perimeter_mean"
+          placeholder="Perimeter Mean"
+          required
+        />
+        <input
+          type="number"
+          step="any"
+          name="area_mean"
+          placeholder="Area Mean"
+          required
+        />
+        <input
+          type="number"
+          step="any"
+          name="concavity_mean"
+          placeholder="Concavity Mean"
+          required
+        />
+        <button type="submit">Predict</button>
+      </form>
+
+      {% if prediction %}
+      <h3>Prediction Result: {{ prediction }}</h3>
+      {% endif %}
+    </div>
+  </body>
+</html>

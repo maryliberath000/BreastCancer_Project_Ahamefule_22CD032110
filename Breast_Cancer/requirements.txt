@@ -1,0 +1,11 @@
+Name: Mary Liberath
+Matric Number: YOUR_MATRIC_NUMBER
+Machine Learning Algorithm Used: Logistic Regression
+Model Persistence Method Used: Joblib
+Live URL: https://your-deployed-link-here
+GitHub Repository Link: https://github.com/yourusername/BreastCancer_Project_MaryLiberath_MatricNo
+flask
+numpy
+pandas
+scikit-learn
+joblib
